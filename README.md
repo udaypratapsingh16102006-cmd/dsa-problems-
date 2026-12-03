@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/0877-stone-game) |
 | [1922-count-good-numbers](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/1922-count-good-numbers) |
 | [2235-add-two-integers](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/2235-add-two-integers) |
+| [3360-stone-removal-game](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/3360-stone-removal-game) |
 ## String
 |  |
 | ------- |
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/2154-keep-multiplying-found-values-by-two) |
+| [3360-stone-removal-game](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/3360-stone-removal-game) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
