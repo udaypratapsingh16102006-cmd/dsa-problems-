@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/0234-palindrome-linked-list) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
 |  |
 | ------- |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/0022-generate-parentheses) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [3884-first-matching-character-from-both-ends](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
