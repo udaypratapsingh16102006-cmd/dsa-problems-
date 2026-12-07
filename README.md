@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/0268-missing-number) |
+| [0441-arranging-coins](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0628-maximum-product-of-three-numbers](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/0877-stone-game) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/0278-first-bad-version) |
+| [0441-arranging-coins](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/0441-arranging-coins) |
 | [1004-max-consecutive-ones-iii](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/1004-max-consecutive-ones-iii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/2089-find-target-indices-after-sorting-array) |
