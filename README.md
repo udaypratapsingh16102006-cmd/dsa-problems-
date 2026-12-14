@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/0022-generate-parentheses) |
 | [0345-reverse-vowels-of-a-string](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/0345-reverse-vowels-of-a-string) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1844-replace-all-digits-with-characters](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/udaypratapsingh16102006-cmd/dsa-problems-/tree/master/3884-first-matching-character-from-both-ends) |
